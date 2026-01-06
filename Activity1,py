@@ -1,0 +1,22 @@
+x=5
+if type(x) is int:
+    print("x is an integer")
+else:
+    print("x is not an integer")
+
+y=3.14
+if type(y) is not float:
+    print("y is a float")
+else:
+    print("y is not a float")
+
+a=10
+b=15
+c=30
+d=a
+if a is d:
+    print("a and d reference the same object")  
+if a is b:
+    print("a and b reference the same object")
+else:
+    print("a and b do not reference the same object")            
